@@ -1,1 +1,1 @@
-Welcome to the sAuth wiki!
+[sAuth-array](https://github.com/lazigi/sAuth/wiki/sAuth-array)
