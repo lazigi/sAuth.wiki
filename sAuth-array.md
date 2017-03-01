@@ -2,7 +2,7 @@
 [Home]()
 # What you can get?
 
->`$sAuth` - ARRAY <br>
+>`$sAuth` it's ARRAY <br><br>
 -`$sAuth['status']` --- Authorized or not<br>
 -`$sAuth['id']` --- SteamID<br>
 -`$sAuth['login']` --- Nickname<br>
